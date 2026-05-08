@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q4 Project</title>
+
+    <style>
+        html{
+            height: 100%;
+        }
+        body{
+            display: flex;
+            margin: 0;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            background-color: #f5f5f5;
+            flex-direction: column;
+            height: 100%;
+        }
+        h1, p{
+            margin: 0;
+        }
+        ul{
+            margin: 0;
+            padding: 0;
+        }
+        .container{
+            display: flex;
+            flex: 1;
+            min-height: 750px;
+        }
+        .sidebar{
+            width: 220px;
+            background-color: #4b3b57;
+            color: white;
+            padding-top: 10px;
+            min-height: 750px;
+        }
+        .logo{
+            padding: 20px 20px;
+            text-align: center;
+            border-bottom: 2px solid rgba(255,255,255,0.1);
+        }
+        .logo img{
+            width: 110px;
+            border-radius: 50%;
+        }
+        .nav-links{
+            list-style: none;
+        }
+        .nav-links li{
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+        }
+        .nav-links a{
+            display: block;
+            padding: 15px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            font-size: 13px;
+            text-align: center;
+        }
+        .nav-links a:hover{
+            background-color: #5e4a6d;
+        }
+        .nav-links a.active {
+            background-color: white;
+            color: #4b3b57;
+        }
+        h1{
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .subtitle{
+            margin-bottom: 20px;
+            color: #333;
+            font-size: 14px;
+        }
+        .content{
+            flex: 1;
+            padding: 20px 40px;
+            overflow-y: auto;
+        }
+        .tasks{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, 300px);
+            gap: 20px;
+        }
+        .task{
+            background-color: white;
+            padding: 15px;
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .task h2{
+            margin: 0;
+            font-size: 18px;
+        }
+        .task p{
+            color: #555;
+            margin: 0;
+            font-size: 14px;
+        }
+        .btn{
+            margin-top: auto;
+            width: 100%;
+            box-sizing: border-box;
+            text-align: center;
+            background-color: #4aa3df;
+            color: white;
+            padding: 10px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: bold;
+        }
+        .btn:hover{
+            background-color: #2f8ac4;
+        }
+        footer{
+            background-color: #303030;
+            color: white;
+            padding: 15px;
+            font-size: 13px;
+            text-align: center;
+        }
+        .footer-container{
+            line-height: 1.6;
+        }
+        .names{
+            margin-bottom: 8px;
+        }
+        .title{
+            font-weight: bold;
+            margin-bottom: 5px;
+            font-size: 14px;
+        }
+        .grade{
+            margin-bottom: 5px;
+            opacity: 0.9;
+        }
+        .copyright{
+            font-size: 11px;
+            opacity: 0.8;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <div class="logo">
+                <img src="logo.png" alt="Logo">
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="dashboard.html">DASHBOARD</a></li>
+                <li><a href="notebooks.html">VIRTUAL NOTEBOOKS</a></li>
+                <li><a href="tasks.html" class="active">TASKS</a></li>
+                <li><a href="profile.html">PROFILE</a></li>
+                <li><a href="calendar.html">CALENDAR</a></li>
+                <li><a href="index.html">LOGOUT</a></li>
+            </ul>
+        </div>
+
+        <div class="content">
+            <h1 style="color: #42324a;">Tasks</h1>
+            <p class="subtitle">Complete your tasks before the deadline.</p><br>
+
+            <div class="tasks">
+
+                <div class="task">
+                    <h2>Values Education</h2>
+                    <p>Final Project<br>Deadline: May 04, 2026 (11:59 PM)</p><br>
+                    <a class="btn">SUBMIT</a>
+                </div>
+
+                <div class="task">
+                    <h2>Music</h2>
+                    <p>Skills Test: Opera Radio Drama<br>Deadline: May 05, 2026 (5:00 PM)</p><br>
+                    <a class="btn">SUBMIT</a>
+                </div>
+
+                <div class="task">
+                    <h2>Social Studies</h2>
+                    <p>Seatwork #2<br>Deadline: May 05, 2026 (6:00 PM)</p><br>
+                    <a class="btn">SUBMIT</a>
+                </div>
+
+                <div class="task">
+                    <h2>English</h2>
+                    <p>4Q Group Evaluation<br>Deadline: May 05, 2026 (6:00 PM)</p><br>
+                    <a class="btn">SUBMIT</a>
+                </div>
+
+                <div class="task">
+                    <h2>ICT</h2>
+                    <p>Skills Test<br>Deadline: May 06, 2026 (5:00 PM)</p><br>
+                    <a class="btn">SUBMIT</a>
+                </div>
+
+                <div class="task">
+                    <h2>ICT</h2>
+                    <p>Quarter Project<br>Deadline: May 08, 2026 (5:00 PM)</p><br>
+                    <a class="btn">SUBMIT</a>
+                </div>
+
+                <div class="task">
+                    <h2>Filipino</h2>
+                    <p>Summative Project<br>Deadline: May 11, 2026 (5:00 PM)</p><br>
+                    <a class="btn">SUBMIT</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="title">Creators</div>
+
+            <div class="names">
+                Alysha Aguilar<br>
+                Sofia Enriquez<br>
+                Taiga Kuwana
+            </div>
+
+            <div class="grade">
+                Grade 9 - Ruby
+            </div>
+
+            <div class="copyright">
+                © 2026 www.InternationalSchoolofStanvard.com
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
